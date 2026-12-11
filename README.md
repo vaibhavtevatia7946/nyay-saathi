@@ -56,5 +56,5 @@ npm start
 
 ---
 
-## 📄 License
+## 📄 Licenses
 MIT License
