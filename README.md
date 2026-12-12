@@ -5,7 +5,7 @@ Live Production URL: **[https://nyay-saathi-eight.vercel.app](https://nyay-saath
 
 ---
 
-## 🚀 Key Featuress
+## 🚀 Key Features
 
 1. **10 Indian Languages with Regional Voice Recognition:**
    - Speak or type in Hindi, English, Marathi, Tamil, Telugu, Bengali, Gujarati, Punjabi, Kannada, or Malayalam.
