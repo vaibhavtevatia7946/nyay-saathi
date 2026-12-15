@@ -27,7 +27,7 @@ Live Production URL: **[https://nyay-saathi-eight.vercel.app](https://nyay-saath
 5. **🚨 Digital Arrest & Fake Notice Scam Inspector:**
    - Identifies fraudulent police/CBI/FedEx notices and "Digital Arrest" extortion threats with red-flag detection and 1930 Helpline links.
 
-6. **📅 15-Day / 30-Day Calendar Reminder:**
+6. **📅 15-Day / 30-Day Calendar Reminders:**
    - One-click deadline sync for Google Calendar & Apple Calendar (.ics).
 
 7. **📍 Pincode & City-based Free Legal Aid (DLSA) & Court Finder:**
