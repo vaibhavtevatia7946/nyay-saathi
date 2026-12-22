@@ -1,5 +1,5 @@
 # ⚖️ Nyay Saathi (न्याय साथी)  
-> **Bolo, complaint ready.** — AI-powered citizen legal drafting & redressal platform for India.
+> **Bolo, complaint ready.** — AI-powered citizen legal drafting & redressal platforms for India.
 
 Live Production URL: **[https://nyay-saathi-eight.vercel.app](https://nyay-saathi-eight.vercel.app)**
 
