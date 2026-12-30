@@ -11,7 +11,7 @@ Live Production URL: **[https://nyay-saathi-eight.vercel.app](https://nyay-saath
    - Speak or type in Hindi, English, Marathi, Tamil, Telugu, Bengali, Gujarati, Punjabi, Kannada, or Malayalam.
    - Generates authentic court-ready Cause Titles and Prayers in regional languages.
 
-2. **2024 New Criminal Laws Up-to-Date:**
+2. **2024 New Criminals Laws Up-to-Date:**
    - **Bharatiya Nyaya Sanhita, 2023 (BNS)**: Section 318 for cheating & fraud (replaces IPC 420).
    - **Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)**: Section 173 for FIR, Zero FIR, and Section 173(4) SP complaints.
    - **Consumer Protection Act, 2019**: Pecuniary thresholds (District <= ₹50 Lakh, State <= ₹2 Crore, National > ₹2 Crore) and Section 69 2-year limitation.
